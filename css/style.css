@@ -1,0 +1,35 @@
+body {
+  font-family: "Cairo", system-ui, sans-serif;
+  background: #f3f5f8;
+  color: #1f2a37;
+}
+.app-header {
+  background: #1d3557;
+  color: #fff;
+  padding: 1.5rem 0;
+}
+.app-header p { opacity: .8; }
+.card { border: 0; border-radius: .75rem; }
+.btn-primary { background: #1d3557; border-color: #1d3557; }
+.btn-primary:hover { background: #274472; border-color: #274472; }
+.list-box { min-height: 3rem; }
+.student-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .5rem .75rem;
+  border-bottom: 1px solid #e5e9f0;
+}
+.student-item:last-child { border-bottom: 0; }
+.avg-badge {
+  background: #e8eef7;
+  color: #1d3557;
+  border-radius: 1rem;
+  padding: .1rem .7rem;
+  font-size: .9rem;
+}
+.report-stat {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1d3557;
+}
